@@ -1,6 +1,5 @@
 -- Inventory Management System | MySQL 8.0+
--- Portfolio project: schema, sample data, automation, reporting and optimization.
--- Run this file in MySQL Workbench. It recreates the database.
+
 
 DROP DATABASE IF EXISTS inventory_management;
 CREATE DATABASE inventory_management;
