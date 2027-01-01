@@ -422,12 +422,6 @@ JOIN products p ON p.product_id = soi.product_id
 WHERE so.status = 'COMPLETED'
 GROUP BY p.product_id, p.product_name;
 
--- 8. TEST THE AUTOMATION (uncomment and run separately)
--- Receive pending purchase order 3; inventory increases and stock movement is logged.
--- CALL receive_purchase_order(3);
---
--- Complete pending sales order 4; stock decreases and movement is logged.
--- CALL complete_sales_order(4);
 --
 -- Check the results:
 -- SELECT * FROM inventory ORDER BY warehouse_id, product_id;
